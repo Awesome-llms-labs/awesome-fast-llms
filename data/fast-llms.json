@@ -1372,6 +1372,25 @@
     ]
   },
   {
+    "name": "AX Engine SGLang",
+    "vendor": "DEFAI Digital",
+    "url": "https://github.com/defai-digital/ax-engine-sglang",
+    "description": "Python add-on that extends SGLang 1.0.0 with DFlash2 recurrent-state replay and optional tree verification on NVIDIA CUDA.",
+    "speed_claim": "Jetson Thor, 8 concurrent clients, Qwen3.8-27B NVFP4: 114.76 stock, 139.96 replay, 150.51 tree aggregate HTTP output tok/s",
+    "speed_verified": true,
+    "speed_url": "https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md",
+    "measured_date": "2026-12-11",
+    "claim_type": "vendor-reported",
+    "status": "active",
+    "category": "engine",
+    "features": [
+      "DFlash2 GDN state replay",
+      "Optional tree verification",
+      "SGLang OpenAI-compatible endpoint",
+      "Apache-2.0"
+    ]
+  },
+  {
     "name": "TensorRT-LLM",
     "vendor": "NVIDIA",
     "url": "https://github.com/NVIDIA/TensorRT-LLM",
