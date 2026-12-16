@@ -13,6 +13,8 @@ exclude = [
   "https://blog.enfabrica.net",  # 403 to automated checks (bot protection); live for humans
   "https://www.eetimes.com",  # flaky HTTP/2 protocol errors with automated checks; live for humans
   "https://www.globenewswire.com",  # flaky HTTP/2 protocol errors with automated checks; live for humans
+  "https://pricepertoken.com",  # 403 to automated checks; live for humans
+  "https://tokenfactory.nebius.com",  # 403 to automated checks; live for humans
 ]
 # Be lenient with rate-limited hosts; retry before failing.
 max_retries = 3
