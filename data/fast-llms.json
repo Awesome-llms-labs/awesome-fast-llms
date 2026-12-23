@@ -788,6 +788,25 @@
     ]
   },
   {
+    "name": "Wafer",
+    "vendor": "Wafer",
+    "url": "https://www.wafer.ai",
+    "description": "Serverless per-token inference API for open models with independently measured speed on OpenRouter.",
+    "speed_claim": "319 tok/s Qwen3.8 27B, latency 0.32s (OpenRouter P50)",
+    "speed_verified": true,
+    "speed_url": "https://openrouter.ai/qwen/qwen3.8-27b",
+    "measured_date": "2026-12-23",
+    "claim_type": "independent",
+    "status": "active",
+    "category": "provider",
+    "features": [
+      "OpenRouter 2026-12-23: second-fastest of 24 Qwen3.8 27B endpoints behind Cerebras (370 tok/s), with the largest request share (26.8%)",
+      "Publishes OpenRouter-measured speed and latency against other providers, including where it is not first (https://www.wafer.ai/benchmarks)",
+      "Reserved Throughput: capacity committed in tokens per minute",
+      "OpenAI-compatible"
+    ]
+  },
+  {
     "name": "Chutes",
     "vendor": "Chutes",
     "url": "https://chutes.ai/",

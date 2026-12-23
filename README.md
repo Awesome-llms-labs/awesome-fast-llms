@@ -124,6 +124,7 @@ Hosted/serverless platforms with a genuine speed angle. Figures pair each with m
 | [DeepInfra](https://deepinfra.com) | GPU cloud | Nemotron 3 Ultra 371 tok/s, TTFT 0.28s (AA); 69.4 tok/s median (OpenBenchmarks) | ✅ independent |
 | [Modal](https://modal.com/) | Serverless GPUs | 222.2 tok/s median, 470ms TTFA, 1.8s A100 cold start (OpenBenchmarks) | ✅ independent |
 | [Telnyx](https://telnyx.com/resources/glm-5-3-latency-benchmarks-provider) | Telco + GPUs | 184.3 tok/s median, 573.5ms TTFA (OpenBenchmarks) | ✅ independent |
+| [Wafer](https://www.wafer.ai) | Serverless API | Qwen3.8 27B 319 tok/s, latency 0.32s; second-fastest of 24 endpoints behind Cerebras (OpenRouter P50, 2026-12-23) | ✅ independent |
 | [Novita AI](https://novita.ai) | Serverless API | 60.6 tok/s median, 1.4s TTFA (OpenBenchmarks) | ✅ independent |
 | [Fireworks AI](https://fireworks.ai) | GPU cloud | Nemotron 3.5 Lightning 501 tok/s, TTFT 0.46s (AA); 58.2 tok/s median (OpenBenchmarks) | ✅ independent |
 | [Z.AI](https://docs.z.ai) | Model platform | GLM-Z1-AirX Ultra-Fast 200 tok/s (vendor); 56.3 tok/s median (OpenBenchmarks) | ✅ independent |
